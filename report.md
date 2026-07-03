@@ -1,7 +1,7 @@
 # Executive Summary
 ## Primetrade.ai — Trader Performance vs Market Sentiment
 **Data Science / Analytics Internship — Round-0 Assignment**
-*Submitted by: [Your Name] | Date: July 2026*
+*Submitted by: Nishant | Date: July 2026*
 
 ---
 
